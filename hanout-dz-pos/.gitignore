@@ -1,0 +1,11 @@
+*.keystore
+*.apk
+*.pem
+*.key
+.env
+node_modules/
+__pycache__/
+*.pyc
+models/
+*-venv/
+.venv/

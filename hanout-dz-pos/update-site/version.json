@@ -1,0 +1,7 @@
+{
+ "versionCode": 36,
+ "versionName": "1.35-test",
+ "apkUrl": "https://pos-dz-update.vercel.app/pos.apk",
+ "sha256": "32c77d2a3a2533340d14a92e6827d42d733e38c1148d2b0cb36ffef6dab27ed3",
+ "notes": "Email password recovery: forgot password on account gate, reset link opens app"
+}
